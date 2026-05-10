@@ -1,0 +1,6 @@
+Instance: C101
+Vehicles: 1
+Distance: 42.4116
+RuntimeSec: 0.0651572
+Routes:
+  1: 0 3 4 2 1 0

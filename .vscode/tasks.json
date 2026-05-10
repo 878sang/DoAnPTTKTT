@@ -1,0 +1,29 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "build ga_galib_vrptw",
+      "type": "shell",
+      "command": "$ga = Get-ChildItem GA-master/ga/*.C | Where-Object { $_.Name -ne 'GAStringGenome.C' } | ForEach-Object { 'GA-master/ga/' + $_.Name }; g++ -w -O2 -std=c++17 -fpermissive -I GA-master -I GA-master/ga ga_galib_vrptw.cpp $ga -o ga_galib_vrptw.exe",
+      "options": {
+        "cwd": "${workspaceFolder}",
+        "shell": {
+          "executable": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+          "args": [
+            "-NoProfile",
+            "-ExecutionPolicy",
+            "Bypass",
+            "-Command"
+          ]
+        }
+      },
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": [
+        "$gcc"
+      ]
+    }
+  ]
+}
